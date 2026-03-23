@@ -1,1 +1,1 @@
-# AFMD-CKAN-GRU
+# Wind Speed Forecasting Model Integrating Adaptive FMD and CKAN-GRU 
